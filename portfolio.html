@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - O Cantinho Da Formiga</title>
+    <style>
+        body {
+            background-color: lemonchiffon;
+            color: rgb(192, 41, 66);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background-color: #fffdf0;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(192, 41, 66, 0.1);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.2em;
+            margin-bottom: 10px;
+        }
+
+        hr {
+            border: none;
+            border-top: 2px solid rgb(192, 41, 66);
+            width: 50%;
+            margin: 20px auto;
+        }
+
+        p {
+            font-size: 1.1em;
+            margin-bottom: 30px;
+            color: rgb(192, 41, 66);
+        }
+
+       
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .gallery-item {
+            background-color: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: contain; 
+            background-color: #f9f6e8; 
+            border-radius: 8px;
+        }
+
+        .gallery-item p {
+            margin: 10px 0 5px 0;
+            font-size: 0.95em;
+            font-weight: bold;
+            color: rgb(192, 41, 66);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: rgb(192, 41, 66);
+            text-decoration: underline;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Portfólio</h1>
+        <hr>
+        <p>Esta é a galeria de imagens, onde poderá ver todas as peças e produtos criados à mão:</p>
+
+        
+        <div class="gallery">
+            
+            <div class="gallery-item">
+                <img src="Imagens/cat.jpg" alt="Artigo de artesanato">
+                <p>Nome do Artigo 1</p>
+            </div>
+
+           
+        </div>
+
+        <div>
+            <a href="index.html" class="back-link">&larr; Voltar à página principal</a>
+        </div>
+    </div>
+
+</body>
+</html>
